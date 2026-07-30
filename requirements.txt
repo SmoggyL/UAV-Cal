@@ -1,0 +1,6 @@
+numpy
+exifread
+pyexiv2
+pyproj
+scipy
+Pillow

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+output/
+dataset/
+.idea/
+*.pyc
+软件著作权申请资料/

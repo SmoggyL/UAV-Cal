@@ -1,0 +1,8 @@
+{
+  "images": [
+    "F:/UAV-Pose-Tool/dataset/UAVD4L-LoD/inTraj/dataset/images/train/100_0006_0008.JPG"
+  ],
+  "models": [
+    "F:/UAV-Pose-Tool/dataset/MODEL/UAVD4L-LoD.blend"
+  ]
+}

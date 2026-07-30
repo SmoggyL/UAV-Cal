@@ -1,0 +1,15 @@
+{
+    "blender_path": "E:/blender-3.3.1-windows-x64/blender.exe",
+    "save_path": "output",
+    "origin_x": 965188.0,
+    "origin_y": 3564995.0,
+    "origin_z": 0.0,
+    "f_mm": 8.8,
+    "sensor_width": 13.2,
+    "sensor_height": 8.8,
+    "width": 5472.0,
+    "height": 3648.0,
+    "exposure": 5.0,
+    "depth_enabled": false,
+    "render_engine": "EEVEE"
+}
